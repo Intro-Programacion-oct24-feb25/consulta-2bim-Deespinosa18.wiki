@@ -22,7 +22,7 @@
 
 3. Dificultad para depurar: Las funciones recursivas pueden ser más difíciles de depurar y entender, especialmente cuando se utilizan incorrectamente o en casos donde la recursión no termina adecuadamente.
    
-    Link: https://amsoft.medium.com/explorando-la-recursividad-en-java-con-ejemplos-prácticos-b7d5f22302f2
+https://amsoft.medium.com/explorando-la-recursividad-en-java-con-ejemplos-prácticos-b7d5f22302f2
 
 # Ejemplos de recursividad en py
 
@@ -35,7 +35,7 @@
 
 
 
-### LINK: https://ellibrodepython.com/recursividad
+https://ellibrodepython.com/recursividad
 
 
 
